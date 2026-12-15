@@ -1,0 +1,50 @@
+(function(){
+  var d=document, h=d.documentElement;
+  // header shadow
+  var hdr=d.querySelector('.hdr');
+  function onS(){ if(hdr) hdr.classList.toggle('scrolled', window.scrollY>8); }
+  window.addEventListener('scroll', onS, {passive:true}); onS();
+  // mobile nav
+  var b=d.querySelector('.burger'), nav=d.querySelector('.nav');
+  if(b&&nav) b.addEventListener('click', function(){ var o=nav.classList.toggle('open'); b.setAttribute('aria-expanded', o); d.body.style.overflow=o?'hidden':''; });
+  // reveal
+  var els=[].slice.call(d.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    els.forEach(function(e){ io.observe(e); });
+  } else els.forEach(function(e){ e.classList.add('in'); });
+  // gallery
+  d.querySelectorAll('.thumbs button').forEach(function(t){
+    t.addEventListener('click', function(){
+      var m=d.querySelector('.pd-gal .main img'); if(!m) return;
+      d.querySelectorAll('.thumbs button').forEach(function(x){x.classList.remove('on');}); t.classList.add('on');
+      m.style.opacity=0; setTimeout(function(){ m.src=t.dataset.src; m.classList.toggle('photo-mode', t.dataset.mode==='photo'); m.style.opacity=1; }, 180);
+    });
+  });
+  // language toggle (AR default, EN via data-en)
+  var toast=d.createElement('div'); toast.className='toast'; d.body.appendChild(toast);
+  function say(t){ toast.textContent=t; toast.classList.add('show'); clearTimeout(say.t); say.t=setTimeout(function(){toast.classList.remove('show');}, 2600); }
+  function apply(lang){
+    var en=lang==='en';
+    h.lang=en?'en':'ar'; h.dir=en?'ltr':'rtl';
+    d.querySelectorAll('[data-en]').forEach(function(el){
+      if(el.dataset.ar===undefined) el.dataset.ar=el.innerHTML;
+      el.innerHTML = en ? el.dataset.en : el.dataset.ar;
+    });
+    d.querySelectorAll('[data-en-ph]').forEach(function(el){
+      if(el.dataset.arPh===undefined) el.dataset.arPh=el.placeholder;
+      el.placeholder = en ? el.dataset.enPh : el.dataset.arPh;
+    });
+    var l=d.querySelector('.lang'); if(l) l.textContent = en ? 'ع' : 'EN';
+  }
+  var cur=localStorage.getItem('aliaf-lang')||'ar';
+  if(cur==='en') apply('en');
+  var lb=d.querySelector('.lang');
+  if(lb) lb.addEventListener('click', function(){
+    cur = cur==='en' ? 'ar' : 'en'; localStorage.setItem('aliaf-lang', cur); apply(cur);
+    if(cur==='en' && !d.body.hasAttribute('data-full-en')) say('English for this page is in progress (demo)');
+  });
+  // demo form
+  var f=d.querySelector('form.f');
+  if(f) f.addEventListener('submit', function(e){ e.preventDefault(); say(h.lang==='en'?'Demo only — form not connected yet':'ديمو فقط — النموذج غير مربوط حالياً'); });
+})();
