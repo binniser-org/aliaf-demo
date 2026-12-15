@@ -292,7 +292,7 @@ form.f textarea{min-height:130px;resize:vertical}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{transition:none!important;scroll-behavior:auto!important}}
 /* responsive */
 @media (max-width:1080px){.nav{display:none}.burger{display:inline-flex}.hdr .btn{display:none}.hdr-actions{margin-inline-start:auto}
- .nav.open{display:flex;position:fixed;top:72px;inset-inline:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;padding:16px 24px;gap:2px;overflow:auto}
+ .nav.open{display:flex;position:absolute;top:100%;inset-inline:0;height:calc(100vh - 72px);height:calc(100dvh - 72px);background:#fff;flex-direction:column;align-items:stretch;padding:16px 24px;gap:2px;overflow:auto}
  .nav.open>a,.nav.open .dd>a{font-size:19px;padding:14px 8px;border-bottom:1px solid var(--line);border-radius:0}
  .nav.open .mega{position:static;opacity:1;visibility:visible;transform:none;width:auto;box-shadow:none;grid-template-columns:repeat(2,1fr);padding:8px 0}
  .nav a.on::after{display:none}
