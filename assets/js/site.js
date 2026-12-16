@@ -31,6 +31,11 @@
       if(el.dataset.ar===undefined) el.dataset.ar=el.innerHTML;
       el.innerHTML = en ? el.dataset.en : el.dataset.ar;
     });
+    d.querySelectorAll('iframe[data-en-src]').forEach(function(el){
+      if(el.dataset.arSrc===undefined) el.dataset.arSrc=el.getAttribute('src');
+      var want = en ? el.dataset.enSrc : el.dataset.arSrc;
+      if(el.getAttribute('src')!==want) el.setAttribute('src', want);
+    });
     d.querySelectorAll('[data-en-ph]').forEach(function(el){
       if(el.dataset.arPh===undefined) el.dataset.arPh=el.placeholder;
       el.placeholder = en ? el.dataset.enPh : el.dataset.arPh;
