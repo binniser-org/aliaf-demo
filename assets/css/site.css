@@ -345,5 +345,7 @@ form.f textarea{min-height:130px;resize:vertical}
 .ftr-map iframe{display:block;width:100%;height:180px;border:0;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);background:#f3f4f8}
 .ftr-map-btn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;min-height:40px;padding:0 16px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line2);color:var(--ink);font-size:14px;font-weight:500;transition:box-shadow .25s,transform .25s}
 .ftr-map-btn:hover{box-shadow:inset 0 0 0 1px rgba(11,16,48,.3);transform:translateY(-1px)}
-.ftr-map-btn svg{width:17px;height:17px;color:var(--blue-d)}
 @media (max-width:560px){.ftr-map{width:100%}.ftr-map-btn{width:100%}}
+/* dec 16: pending notes wrap on small screens */
+.tag-verify{max-width:100%}
+@media (max-width:560px){.tag-verify{white-space:normal;flex-wrap:wrap;border-radius:14px;line-height:1.5;padding:4px 12px}}
