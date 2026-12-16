@@ -425,3 +425,26 @@ html:not([lang=en]) .ftr .bottom .en{font-size:15px}
 html:not([lang=en]) .ftr a.en{font-size:15.5px}
 html:not([lang=en]) .chips li.en{font-size:15px}
 }
+
+/* dec 16: bolder Arabic, easy on the eye (IBM Plex Sans Arabic 500/600/700) */
+html:not([lang=en]) body{font-weight:500;line-height:1.8}
+html:not([lang=en]) p,html:not([lang=en]) .lead,html:not([lang=en]) li,html:not([lang=en]) td,
+html:not([lang=en]) .note,html:not([lang=en]) .cap,html:not([lang=en]) small,html:not([lang=en]) .demo-bar,
+html:not([lang=en]) .ftr .bottom,html:not([lang=en]) .ftr p,html:not([lang=en]) dt,html:not([lang=en]) dd{font-weight:500}
+html:not([lang=en]) p,html:not([lang=en]) .lead,html:not([lang=en]) .sec-head p,html:not([lang=en]) .card .body p,
+html:not([lang=en]) .cta p,html:not([lang=en]) .ftr p{line-height:1.8}
+html:not([lang=en]) .muted,html:not([lang=en]) .note,html:not([lang=en]) .ftr .bottom,
+html:not([lang=en]) .crumbs,html:not([lang=en]) .tender>span,html:not([lang=en]) .ph span,html:not([lang=en]) dt{color:var(--ink2)}
+/* menus, lists, buttons, labels, card titles: 600 */
+html:not([lang=en]) .nav a,html:not([lang=en]) .dd a,html:not([lang=en]) .mega a,
+html:not([lang=en]) .subnav a,html:not([lang=en]) .crumbs,html:not([lang=en]) .ftr ul,html:not([lang=en]) .ftr ul a,
+html:not([lang=en]) .ftr ul li,html:not([lang=en]) .ftr .ftr-addr,html:not([lang=en]) .btn,
+html:not([lang=en]) .ftr-map-btn,html:not([lang=en]) .link,html:not([lang=en]) .more,
+html:not([lang=en]) .all,html:not([lang=en]) .aw-all,html:not([lang=en]) .chips li,
+html:not([lang=en]) form.f label,html:not([lang=en]) .eyebrow,html:not([lang=en]) .kv dt,
+html:not([lang=en]) .aw-cap b,html:not([lang=en]) h3,html:not([lang=en]) h4,html:not([lang=en]) .card .body h3,
+html:not([lang=en]) th,html:not([lang=en]) .cap,html:not([lang=en]) .tag-wait,html:not([lang=en]) .tag-verify{font-weight:600}
+/* section and hero headings: 700 */
+html:not([lang=en]) h1,html:not([lang=en]) .h1,html:not([lang=en]) h2,html:not([lang=en]) .h2{font-weight:700;letter-spacing:0;line-height:1.3}
+html:not([lang=en]) h3{line-height:1.45}
+html:not([lang=en]) .eyebrow{color:var(--ink2)}
