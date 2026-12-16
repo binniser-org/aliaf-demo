@@ -389,3 +389,10 @@ html[lang=en] .aw-all svg,html[lang=en] .lb-prev svg,html[lang=en] .lb-next svg{
 body.lb-open{overflow:hidden}
 @media (max-width:1080px){.aw-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:760px){.aw-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.aw-media{padding:12px;aspect-ratio:4/5}.aw-cap{padding:10px 12px 12px}.aw-cap b{font-size:13px}.lb{padding:64px 16px 20px}.lb-nav{top:auto;bottom:14px;transform:none}.lb-prev{inset-inline-start:calc(50% + 8px)}.lb-next{inset-inline-end:calc(50% + 8px)}.lb-fig img{max-height:calc(100dvh - 210px);padding:10px}.aw-head{flex-wrap:wrap}.awards-teaser{padding-top:56px;padding-bottom:56px}}
+
+/* dec 16: legacy certs, 2 cards */
+.aw-legacy{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px}
+.aw-legacy .card .media img{max-width:100%;height:auto!important}
+.aw-legacy .card .media img[src*="saudi-made"]{max-height:70px;width:auto}
+@media (max-width:560px){.aw-legacy .card .media{align-items:center}.aw-legacy .card .media img[src*="saudi-made"]{margin-bottom:0!important}.aw-legacy .card .media img[src*="iso-cert"]{height:auto!important;max-height:120px}}
+@media (max-width:560px){.aw-legacy .card .media{padding:12px}.aw-legacy .card .media img[src*="iso-cert"]{max-height:100px}}
