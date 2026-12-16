@@ -448,3 +448,27 @@ html:not([lang=en]) th,html:not([lang=en]) .cap,html:not([lang=en]) .tag-wait,ht
 html:not([lang=en]) h1,html:not([lang=en]) .h1,html:not([lang=en]) h2,html:not([lang=en]) .h2{font-weight:700;letter-spacing:0;line-height:1.3}
 html:not([lang=en]) h3{line-height:1.45}
 html:not([lang=en]) .eyebrow{color:var(--ink2)}
+
+/* dec 16: bold stat numbers + English pages match the bolder Arabic */
+.stat b{font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.stat b small{font-weight:600;color:var(--ink)}
+.keys b{font-weight:600;color:var(--ink)}
+.sub-en,.spec-h .en{font-weight:600}
+html[lang=en] body{font-weight:500}
+html[lang=en] p,html[lang=en] .lead,html[lang=en] li,html[lang=en] td,
+html[lang=en] .note,html[lang=en] .cap,html[lang=en] small,html[lang=en] .demo-bar,
+html[lang=en] .ftr .bottom,html[lang=en] .ftr p,html[lang=en] dt,html[lang=en] dd,
+html[lang=en] .stat span,html[lang=en] .keys span{font-weight:500}
+html[lang=en] .muted,html[lang=en] .note,html[lang=en] .ftr .bottom,
+html[lang=en] .crumbs,html[lang=en] .tender>span,html[lang=en] .ph span,html[lang=en] dt{color:var(--ink2)}
+html[lang=en] .nav a,html[lang=en] .dd a,html[lang=en] .mega a,html[lang=en] .mega small,
+html[lang=en] .subnav a,html[lang=en] .crumbs,html[lang=en] .ftr ul,html[lang=en] .ftr ul a,
+html[lang=en] .ftr ul li,html[lang=en] .ftr .ftr-addr,html[lang=en] .btn,
+html[lang=en] .ftr-map-btn,html[lang=en] .link,html[lang=en] .more,
+html[lang=en] .all,html[lang=en] .aw-all,html[lang=en] .chips li,
+html[lang=en] form.f label,html[lang=en] .eyebrow,html[lang=en] .kv dt,
+html[lang=en] .aw-cap b,html[lang=en] h3,html[lang=en] h4,html[lang=en] .card .body h3,
+html[lang=en] th,html[lang=en] .cap,html[lang=en] .tag-wait,html[lang=en] .tag-verify,
+html[lang=en] .card .en-t,html[lang=en] .en-t,html[lang=en] .badges-mini>span,html[lang=en] .models span{font-weight:600}
+html[lang=en] .eyebrow{color:var(--ink2)}
+html[lang=en] h1,html[lang=en] .h1,html[lang=en] h2,html[lang=en] .h2{font-weight:700}
