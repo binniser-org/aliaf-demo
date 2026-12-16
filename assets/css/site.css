@@ -396,3 +396,32 @@ body.lb-open{overflow:hidden}
 .aw-legacy .card .media img[src*="saudi-made"]{max-height:70px;width:auto}
 @media (max-width:560px){.aw-legacy .card .media{align-items:center}.aw-legacy .card .media img[src*="saudi-made"]{margin-bottom:0!important}.aw-legacy .card .media img[src*="iso-cert"]{height:auto!important;max-height:120px}}
 @media (max-width:560px){.aw-legacy .card .media{padding:12px}.aw-legacy .card .media img[src*="iso-cert"]{max-height:100px}}
+
+/* dec 16: English labels on Arabic pages — clearer and bolder */
+html:not([lang=en]) .eyebrow .en{font-size:17px;font-weight:600;color:var(--ink2);opacity:1}
+html:not([lang=en]) .sub-en{font-size:clamp(20px,2vw,25px);font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .card .en-t,html:not([lang=en]) .en-t{font-size:16.5px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .mega small{font-size:15px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .ft-i small{font-size:16px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .spec-h .en{font-size:17.5px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .tbl td .en{font-size:15.5px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .fam-num,html:not([lang=en]) .card .num{font-size:16px;font-weight:600}
+html:not([lang=en]) .stat em{font-size:16px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .ftr .bottom .en{font-size:16px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .strip small{font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .ftr a.en{font-size:16.5px;font-weight:600;color:var(--ink2)}
+html:not([lang=en]) .chips li.en{font-size:16.5px;font-weight:600;color:var(--ink)}
+@media (max-width:560px){
+html:not([lang=en]) .eyebrow .en{font-size:15px}
+html:not([lang=en]) .sub-en{font-size:20px}
+html:not([lang=en]) .card .en-t,html:not([lang=en]) .en-t{font-size:15px}
+html:not([lang=en]) .mega small{font-size:15px}
+html:not([lang=en]) .ft-i small{font-size:15px}
+html:not([lang=en]) .spec-h .en{font-size:16px}
+html:not([lang=en]) .tbl td .en{font-size:15px}
+html:not([lang=en]) .fam-num,html:not([lang=en]) .card .num{font-size:15px}
+html:not([lang=en]) .stat em{font-size:15px}
+html:not([lang=en]) .ftr .bottom .en{font-size:15px}
+html:not([lang=en]) .ftr a.en{font-size:15.5px}
+html:not([lang=en]) .chips li.en{font-size:15px}
+}
