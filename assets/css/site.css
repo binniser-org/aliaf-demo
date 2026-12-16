@@ -328,3 +328,13 @@ form.f textarea{min-height:130px;resize:vertical}
 .logos36 .logo-t img{max-height:76px;max-width:100%}
 @media (max-width:900px){.logos36{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:560px){.logos36{grid-template-columns:repeat(3,1fr);gap:10px}.logos36 .logo-t{height:92px;padding:12px;border-radius:14px}.logos36 .logo-t img{max-height:58px}}
+/* dec 16 logo: vector, larger */
+.logo{display:inline-flex;align-items:center;flex:none}
+.logo img{height:60px;width:auto;display:block}
+.hdr .wrap{height:84px}
+.ftr .logo img{height:64px}
+@media (max-width:1080px){.nav.open{height:calc(100vh - 84px);height:calc(100dvh - 84px)}}
+@media (max-width:560px){.logo img{height:42px}.hdr .wrap{height:72px;gap:12px}.nav.open{height:calc(100vh - 72px);height:calc(100dvh - 72px)}.ftr .logo img{height:52px}}
+.nav>a,.nav .dd>a{white-space:nowrap}
+@media (min-width:1081px) and (max-width:1300px){.hdr .wrap{gap:16px}.logo img{height:54px}.nav{gap:0}.nav>a,.nav .dd>a{padding:8px 9px}}
+@media (min-width:1081px) and (max-width:1160px){html[lang=en] .nav>a,html[lang=en] .nav .dd>a{padding:8px 6px;font-size:14.5px}}
