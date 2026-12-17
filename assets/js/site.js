@@ -40,13 +40,22 @@
       if(el.dataset.arPh===undefined) el.dataset.arPh=el.placeholder;
       el.placeholder = en ? el.dataset.enPh : el.dataset.arPh;
     });
+    d.querySelectorAll('[data-en-title]').forEach(function(el){
+      if(el.dataset.arTitle===undefined) el.dataset.arTitle=el.getAttribute('title')||'';
+      el.setAttribute('title', en ? el.dataset.enTitle : el.dataset.arTitle);
+    });
+    if(h.dataset.arDoctitle===undefined) h.dataset.arDoctitle=d.title;
+    if(h.dataset.titleEn) d.title = en ? h.dataset.titleEn : h.dataset.arDoctitle;
     var l=d.querySelector('.lang'); if(l) l.textContent = en ? 'ع' : 'EN';
   }
-  var cur=localStorage.getItem('aliaf-lang')||'ar';
-  if(cur==='en') apply('en');
+  var q=(location.search.match(/[?&]lang=(en|ar)\b/)||[])[1];
+  var cur=q||localStorage.getItem('aliaf-lang')||'ar';
+  if(q){ try{ localStorage.setItem('aliaf-lang', q); }catch(e){} }
+  apply(cur);
   var lb=d.querySelector('.lang');
   if(lb) lb.addEventListener('click', function(){
-    cur = cur==='en' ? 'ar' : 'en'; localStorage.setItem('aliaf-lang', cur); apply(cur);
+    cur = cur==='en' ? 'ar' : 'en'; try{ localStorage.setItem('aliaf-lang', cur); }catch(e){} apply(cur);
+    if(/[?&]lang=/.test(location.search) && history.replaceState){ var u=new URL(location.href); u.searchParams.set('lang', cur); history.replaceState(null,'',u); }
     if(cur==='en' && !d.body.hasAttribute('data-full-en')) say('English for this page is in progress (demo)');
   });
   // demo form
@@ -86,6 +95,13 @@
   // keep captions in sync with language toggle
   var lbtn=d.querySelector('.lang');
   if(lbtn) lbtn.addEventListener('click', function(){ setTimeout(function(){ if(!lb.hidden) show(cur); },0); });
+})();
+
+/* sync alt / aria-label with language on every page */
+(function(){
+  var d=document, h=d.documentElement;
+  var lbtn=d.querySelector('.lang');
+  function isEn(){ return h.lang==='en'; }
   // data-en-alt / data-en-aria
   function syncAttrs(){
     var en=isEn();
