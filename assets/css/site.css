@@ -472,3 +472,11 @@ html[lang=en] th,html[lang=en] .cap,html[lang=en] .tag-wait,html[lang=en] .tag-v
 html[lang=en] .card .en-t,html[lang=en] .en-t,html[lang=en] .badges-mini>span,html[lang=en] .models span{font-weight:600}
 html[lang=en] .eyebrow{color:var(--ink2)}
 html[lang=en] h1,html[lang=en] .h1,html[lang=en] h2,html[lang=en] .h2{font-weight:700}
+
+/* dec 17: cards with a main image + extra image (400A pillar, 800A service box) */
+.types .card .media.multi{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:10px;padding:14px;align-items:stretch;aspect-ratio:auto;min-height:0}
+.types .card .media.multi>div{display:flex;align-items:center;justify-content:center;min-width:0;border-radius:14px;background:rgba(245,245,247,.7);padding:10px;min-height:240px}
+.types .card .media.multi img{width:100%!important;height:100%!important;max-height:260px!important;object-fit:contain!important;mix-blend-mode:multiply}
+@media (max-width:560px){.types .card .media.multi{grid-template-columns:minmax(0,1fr);padding:12px}.types .card .media.multi>div{min-height:0}.types .card .media.multi img{max-height:300px!important;height:auto!important}}
+.types .card .media.multi .m-main.photo{padding:10px}
+.types .card .media.multi .m-main.photo img{object-fit:contain!important}
