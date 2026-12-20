@@ -491,3 +491,8 @@ html[lang=en] h1,html[lang=en] .h1,html[lang=en] h2,html[lang=en] .h2{font-weigh
 .cat-card{grid-template-columns:170px minmax(0,1fr)}.cat-card>div{min-width:0}.cat-card h3,.cat-card .en-t,.cat-card p{overflow-wrap:break-word}
 @media (max-width:560px){.cat-card{grid-template-columns:96px minmax(0,1fr)}}
 @media (max-width:560px){.cat-card{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:18px;padding:26px 18px}.cat-card .cat-cover{width:124px}.cat-card .cat-meta,.cat-card .btns{justify-content:center}.cat-card .chips{justify-content:center}}
+
+/* EN mobile: render Google map wider so the factory place card (name + RNSA8985) is shown, scaled to fit */
+html[lang=en] .map-scaled{position:relative;overflow:hidden}
+html[lang=en] .map-scaled>iframe{position:absolute;top:0;left:0;max-width:none}
+html[lang=en] .ftr-map.map-scaled{height:220px}

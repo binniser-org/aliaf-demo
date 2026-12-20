@@ -111,3 +111,31 @@
   syncAttrs();
   if(lbtn) lbtn.addEventListener('click', function(){ setTimeout(syncAttrs,0); });
 })();
+
+/* EN on narrow screens: Google hides the place card under ~400px, so render the embed at 640px and scale it down */
+(function(){
+  var W=640;
+  function fit(){
+    var en=document.documentElement.lang==='en';
+    document.querySelectorAll('.map-wrap,.ftr-map').forEach(function(box){
+      var f=box.querySelector('iframe'); if(!f) return;
+      var cw=box.clientWidth;
+      if(en && cw && cw<420){
+        box.classList.add('map-scaled');
+        var ch=box.classList.contains('ftr-map')?220:300;
+        if(!box.classList.contains('ftr-map')) box.style.height=ch+'px';
+        var s=cw/W;
+        f.style.width=W+'px'; f.style.height=Math.ceil(ch/s)+'px';
+        f.style.transform='scale('+s+')'; f.style.transformOrigin='0 0';
+      }else{
+        box.classList.remove('map-scaled'); box.style.height='';
+        f.style.width=''; f.style.height=''; f.style.transform=''; f.style.transformOrigin='';
+      }
+    });
+  }
+  window.addEventListener('resize',fit);
+  window.addEventListener('load',fit);
+  var lb=document.querySelector('.lang'); if(lb) lb.addEventListener('click',function(){ setTimeout(fit,0); });
+  new MutationObserver(fit).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  fit();
+})();
