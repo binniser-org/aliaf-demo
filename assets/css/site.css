@@ -480,3 +480,8 @@ html[lang=en] h1,html[lang=en] .h1,html[lang=en] h2,html[lang=en] .h2{font-weigh
 @media (max-width:560px){.types .card .media.multi{grid-template-columns:minmax(0,1fr);padding:12px}.types .card .media.multi>div{min-height:0}.types .card .media.multi img{max-height:300px!important;height:auto!important}}
 .types .card .media.multi .m-main.photo{padding:10px}
 .types .card .media.multi .m-main.photo img{object-fit:contain!important}
+/* dec 20: studio product photos (transparent) */
+.card .media img[src*="studio/"],.stage .items img[src*="studio/"]{object-fit:contain;max-width:92%}
+.pd-gal .main img[src*="studio/"]{object-fit:contain;max-width:90%}
+.types .card .media.multi:has(> :nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:560px){.types .card .media.multi:has(> :nth-child(3)){grid-template-columns:minmax(0,1fr)}}
