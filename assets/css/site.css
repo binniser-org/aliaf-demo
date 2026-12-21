@@ -530,3 +530,16 @@ html[lang=en] .ftr-map.map-scaled{height:220px}
 @media (max-width:1080px){.ind.ind5{grid-template-columns:repeat(2,minmax(0,1fr))}.ind.ind5 > a,.ind.ind5 > a:nth-child(4),.ind.ind5 > a:nth-child(5){grid-column:auto}.ind.ind5 > a:nth-child(5){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}}
 @media (max-width:860px){.why-sec{padding-top:56px}.why-sec + section{padding-top:56px}}
 @media (max-width:560px){.ind.ind5{grid-template-columns:1fr}.ind.ind5 > a:nth-child(5){grid-column:auto;width:auto}.why-sec{padding-top:44px}.why-sec + section{padding-top:48px}}
+
+/* Dec 21 — round 12 */
+.phero .top .rv > h1:first-child{margin-top:0}
+.cert-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.cert-card{display:flex;flex-direction:column;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 16px 18px;text-align:center}
+.cert-media{display:flex;align-items:center;justify-content:center;width:100%;height:96px}
+.cert-media img{max-width:78%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.cert-card b{font-size:14.5px;font-weight:600;color:var(--ink2);line-height:1.45}
+.cert-block{margin-top:40px}
+.cert-sub{font-size:clamp(22px,2.4vw,28px);font-weight:600;margin-bottom:20px}
+.cert-block + .grid{margin-top:40px !important}
+@media (max-width:1080px){.cert-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cert-card{padding:18px 10px 14px;border-radius:16px}.cert-media{height:72px}.cert-card b{font-size:13.5px}}
