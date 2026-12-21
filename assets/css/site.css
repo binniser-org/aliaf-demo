@@ -517,3 +517,16 @@ html[lang=en] .ftr-map.map-scaled{height:220px}
 @media (max-width:1080px){.ind.ind4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:860px){.why-list{grid-template-columns:repeat(2,minmax(0,1fr))}.why-list li,.why-list li:nth-child(4),.why-list li:nth-child(5),.why-list li.wide{grid-column:span 1}.why-list li.wide{grid-column:span 2}}
 @media (max-width:560px){.why-list{grid-template-columns:1fr}.why-list li.wide{grid-column:span 1}.why-aliaf{margin-top:40px;padding-top:32px}.ind.ind4{grid-template-columns:1fr}.about-p{font-size:16.5px}}
+
+/* Dec 21 — final client updates */
+.why-sec{padding-top:72px;padding-bottom:8px}
+.why-sec .why-aliaf{margin-top:0;padding-top:0;border-top:0}
+.why-sec + section{padding-top:72px}
+.why-head h2{font-size:clamp(28px,3.6vw,42px)}
+.ind.ind5{grid-template-columns:repeat(6,minmax(0,1fr))}
+.ind.ind5 > a{grid-column:span 2}
+.ind.ind5 > a:nth-child(4){grid-column:2 / span 2}
+.ind.ind5 > a:nth-child(5){grid-column:4 / span 2}
+@media (max-width:1080px){.ind.ind5{grid-template-columns:repeat(2,minmax(0,1fr))}.ind.ind5 > a,.ind.ind5 > a:nth-child(4),.ind.ind5 > a:nth-child(5){grid-column:auto}.ind.ind5 > a:nth-child(5){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}}
+@media (max-width:860px){.why-sec{padding-top:56px}.why-sec + section{padding-top:56px}}
+@media (max-width:560px){.ind.ind5{grid-template-columns:1fr}.ind.ind5 > a:nth-child(5){grid-column:auto;width:auto}.why-sec{padding-top:44px}.why-sec + section{padding-top:48px}}
