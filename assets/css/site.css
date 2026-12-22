@@ -552,3 +552,26 @@ html[lang=en] .ftr-map.map-scaled{height:220px}
 .pd-gal .thumbs img[src*="studio/pair-"]{object-fit:contain}
 @media (max-width:560px){.stage .items img[src*="studio/pair-"]{max-width:32%!important;max-height:220px!important}.stage .items:has(> img:nth-child(2):last-child) img[src*="studio/pair-"]{max-width:48%!important}.pd-gal .main img[src*="studio/pair-"]{max-height:340px!important}}
 @media (max-width:560px){.stage .items:has(> img[src*="studio/pair-"]:nth-child(3)){flex-direction:column;align-items:center;gap:22px}.stage .items:has(> img[src*="studio/pair-"]:nth-child(3)) img[src*="studio/pair-"]{max-width:88%!important;max-height:300px!important;width:auto!important}}
+/* Round 17: single pair on industries stage fills the stage */
+.stage .items > img[src*="studio/pair-"]:only-child{max-width:86%!important;max-height:440px!important;width:auto!important}
+@media (max-width:860px){.stage .items > img[src*="studio/pair-"]:only-child{max-width:80%!important;max-height:300px!important}}
+@media (max-width:560px){.stage .items > img[src*="studio/pair-"]:only-child{max-width:84%!important;max-height:280px!important}}
+/* Round 17: FRP bento for Construction & Contracting */
+.photo.frp-bento{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:6px;background:#fff;padding:6px}
+.photo.frp-bento img{width:100%;height:100%;object-fit:cover;display:block;border-radius:18px}
+.photo.frp-bento img.b1{grid-row:1/3}
+@media (max-width:560px){.photo.frp-bento{grid-template-columns:1fr 1fr;grid-template-rows:1.25fr 1fr;gap:5px;padding:5px;aspect-ratio:4/3!important}.photo.frp-bento img{border-radius:12px}.photo.frp-bento img.b1{grid-row:auto;grid-column:1/3}}
+/* Round 17: five process cards, 3 on top + 2 centered */
+.grid.proc5{grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
+.grid.proc5 > .card{grid-column:span 2}
+.grid.proc5 > .card:nth-child(4){grid-column:2/span 2}
+.grid.proc5 > .card:nth-child(5){grid-column:4/span 2}
+.grid.proc5 .card .media{aspect-ratio:16/10}
+.grid.proc5 .card .media:not(.photo){align-items:center;padding:26px 28px}
+.grid.proc5 .card .media:not(.photo) img{max-height:100%;max-width:100%;width:auto;height:auto}
+.grid.proc5 .card .media img[src*="studio/"]{max-width:88%}
+.grid.proc5 .card .media img[src*="p-breakers"]{max-height:92%}
+@media (max-width:980px){.grid.proc5{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.proc5 > .card,.grid.proc5 > .card:nth-child(4),.grid.proc5 > .card:nth-child(5){grid-column:auto}.grid.proc5 > .card:nth-child(5){grid-column:1/3;width:calc(50% - 12px);justify-self:center}}
+@media (max-width:560px){.grid.proc5{grid-template-columns:minmax(0,1fr);gap:18px}.grid.proc5 > .card:nth-child(5){grid-column:auto;width:auto}}
+/* Round 17: hide repeated English subtitle under sector H2 in EN mode */
+html[lang=en] .sub-en.dup-en{display:none}
