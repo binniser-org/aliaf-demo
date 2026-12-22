@@ -613,3 +613,23 @@ a.photo.ph-link:focus-visible{outline:2px solid rgba(11,16,48,.45);outline-offse
  .stage .items.eq-frp{--eq-h:128px}
  .stage .items.eq-frp > a.st-link{order:0}
 }
+/* Round 19: bold, equal-height hero products */
+.stage .items.eq{gap:2.5%}
+.stage .items.eq-frp{--eq-h:228px}
+.stage .items.eq-steel{--eq-h:200px}
+.stage .items.eq-home{--eq-h:230px}
+.stage .items.eq-brk{--eq-h:228px}
+@media (min-width:861px) and (max-width:1100px){
+ .stage .items.eq-frp{--eq-h:180px}
+ .stage .items.eq-steel{--eq-h:156px}}
+@media (min-width:561px) and (max-width:860px){
+ .stage .items.eq-frp{--eq-h:320px}}
+@media (max-width:560px){
+ .stage{padding-left:14px;padding-right:14px}
+ .stage .items.eq-frp{flex-direction:row;align-items:flex-end;gap:6%}
+ .stage .items.eq-frp{--eq-h:162px}
+ .stage .items.eq-home{--eq-h:162px}
+ .stage .items.eq-brk{--eq-h:164px}
+ .stage .items.eq-steel{--eq-h:200px;flex-direction:column;align-items:center;gap:26px;padding-top:34px}
+ .phero .stage:has(.items.eq-steel){min-height:0;padding-top:44px}
+}
