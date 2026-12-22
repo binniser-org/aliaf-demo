@@ -575,3 +575,41 @@ html[lang=en] .ftr-map.map-scaled{height:220px}
 @media (max-width:560px){.grid.proc5{grid-template-columns:minmax(0,1fr);gap:18px}.grid.proc5 > .card:nth-child(5){grid-column:auto;width:auto}}
 /* Round 17: hide repeated English subtitle under sector H2 in EN mode */
 html[lang=en] .sub-en.dup-en{display:none}
+/* Round 18: hero covers — products at one equal height, each clickable */
+.stage .items.eq{align-items:flex-end;gap:3%}
+.stage .items.eq > a.st-link{display:flex;align-items:flex-end;justify-content:center;flex:0 1 auto;min-width:0;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.stage .items.eq > a.st-link:focus-visible{outline:2px solid rgba(11,16,48,.45);outline-offset:6px}
+.stage .items.eq > a.st-link > img{height:var(--eq-h,220px)!important;width:auto!important;max-width:none!important;max-height:none!important;object-fit:contain}
+.stage .items.eq > a.st-link:hover > img{transform:translateY(-6px)}
+.card[id]{scroll-margin-top:150px}
+#types{scroll-margin-top:140px}
+a.photo.ph-link{display:block;cursor:pointer}
+a.photo.ph-link:focus-visible{outline:2px solid rgba(11,16,48,.45);outline-offset:4px}
+.stage .items.eq-steel{--eq-h:196px}
+.stage .items.eq-frp{--eq-h:114px}
+.stage .items.eq-home{--eq-h:236px}
+.stage .items.eq-pillar{--eq-h:330px}
+.stage .items.eq-brk{--eq-h:232px}
+@media (min-width:861px) and (max-width:1100px){
+ .stage .items.eq-steel{--eq-h:164px}
+ .stage .items.eq-frp{--eq-h:92px}
+ .stage .items.eq-home{--eq-h:200px}
+ .stage .items.eq-pillar{--eq-h:320px}
+ .stage .items.eq-brk{--eq-h:200px}}
+@media (min-width:561px) and (max-width:860px){
+ .stage .items.eq-steel{--eq-h:270px}
+ .stage .items.eq-frp{--eq-h:172px}
+ .stage .items.eq-home{--eq-h:300px}
+ .stage .items.eq-pillar{--eq-h:330px}
+ .stage .items.eq-brk{--eq-h:270px}}
+@media (max-width:560px){
+ .stage .items.eq-steel{--eq-h:114px}
+ .stage .items.eq-frp{--eq-h:66px}
+ .stage .items.eq-home{--eq-h:136px}
+ .stage .items.eq-pillar{--eq-h:230px}
+ .stage .items.eq-brk{--eq-h:132px}}
+@media (max-width:560px){
+ .stage .items.eq-frp{flex-direction:column;align-items:center;gap:18px}
+ .stage .items.eq-frp{--eq-h:128px}
+ .stage .items.eq-frp > a.st-link{order:0}
+}
