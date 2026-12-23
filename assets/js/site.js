@@ -141,3 +141,59 @@
   new MutationObserver(fit).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   fit();
 })();
+/* news ticker loader (assets/data/news.json) */
+(function(){
+  var bar=document.querySelector('.news-bar');
+  if(!bar) return;
+  var track=bar.querySelector('[data-news-track]');
+  var lbl=bar.querySelector('[data-news-label]');
+  if(!track) return;
+  function render(data){
+    if(!data || data.enabled===false || !Array.isArray(data.items) || !data.items.length){
+      bar.hidden=true;
+      return;
+    }
+    bar.hidden=false;
+    var en=document.documentElement.lang==='en';
+    if(lbl){
+      lbl.dataset.ar=data.labelAr||'آخر الأخبار';
+      lbl.dataset.en=data.labelEn||'Latest News';
+      lbl.textContent=en?lbl.dataset.en:lbl.dataset.ar;
+    }
+    function buildSeq(hidden){
+      var div=document.createElement('div');
+      div.className='news-seq';
+      if(hidden) div.setAttribute('aria-hidden','true');
+      data.items.forEach(function(it){
+        var txt=en?(it.en||it.ar||''):(it.ar||it.en||'');
+        if(!txt) return;
+        var el;
+        if(it.href){
+          el=document.createElement('a');
+          el.href=it.href;
+          if(hidden) el.tabIndex=-1;
+        } else {
+          el=document.createElement('span');
+          el.className='news-item';
+        }
+        el.dataset.ar=it.ar||it.en||'';
+        el.dataset.en=it.en||it.ar||'';
+        el.textContent=txt;
+        div.appendChild(el);
+        var sep=document.createElement('span');
+        sep.className='news-sep';
+        sep.setAttribute('aria-hidden','true');
+        sep.textContent='•';
+        div.appendChild(sep);
+      });
+      return div;
+    }
+    track.innerHTML='';
+    track.appendChild(buildSeq(false));
+    track.appendChild(buildSeq(true));
+  }
+  fetch('assets/data/news.json', {cache:'no-cache'})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(data){ if(data) render(data); })
+    .catch(function(){ /* keep static fallback */ });
+})();

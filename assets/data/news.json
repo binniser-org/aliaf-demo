@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "labelAr": "آخر الأخبار",
+  "labelEn": "Latest News",
+  "items": [
+    {
+      "ar": "أكثر من 45 عاماً من الخبرة في تصنيع منتجات الألياف الزجاجية — مصنع ألياف بالمدينة الصناعية الثانية بالرياض",
+      "en": "Over 45 years of manufacturing excellence in fiberglass products — ALIAF factory in Riyadh 2nd Industrial City",
+      "href": "about.html"
+    },
+    {
+      "ar": "منتجات معتمدة لدى الشركة السعودية للكهرباء وشركة المياه الوطنية ومعتمدة بـ ISO 9001 وSASO",
+      "en": "Approved by Saudi Electricity Company (SEC) and National Water Company (NWC), certified to ISO 9001 & SASO",
+      "href": "quality.html"
+    },
+    {
+      "ar": "تصفّح الكتالوجات الفنية المحدثة لخطوط منتجات ألياف الـ 9",
+      "en": "Browse the updated technical catalogs for ALIAF's 9 product lines",
+      "href": "catalogs.html"
+    },
+    {
+      "ar": "صناعة سعودية 100% — صناديق عدادات الكهرباء والمياه، القواطع، أنظمة الكابلات، والدرابزين والسلالم والممرات",
+      "en": "100% Saudi Made — electric & water meter boxes, circuit breakers, cable management, and FRP handrails, ladders & walkways",
+      "href": "products.html"
+    }
+  ]
+}
