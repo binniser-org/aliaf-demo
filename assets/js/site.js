@@ -46,6 +46,8 @@
     });
     if(h.dataset.arDoctitle===undefined) h.dataset.arDoctitle=d.title;
     if(h.dataset.titleEn) d.title = en ? h.dataset.titleEn : h.dataset.arDoctitle;
+    var md=d.querySelector('meta[name="description"]');
+    if(md){ if(md.dataset.arDesc===undefined) md.dataset.arDesc=md.getAttribute('content')||''; if(md.dataset.descEn) md.setAttribute('content', en?md.dataset.descEn:md.dataset.arDesc); }
     var l=d.querySelector('.lang'); if(l) l.textContent = en ? 'ع' : 'EN';
   }
   var q=(location.search.match(/[?&]lang=(en|ar)\b/)||[])[1];
